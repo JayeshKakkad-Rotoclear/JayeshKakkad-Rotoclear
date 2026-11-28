@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-11-28T08:17:45.713Z",
+  "generatedAt": "2026-11-28T20:28:30.392Z",
   "year": 2026,
-  "commitsYear": 2390,
-  "commits12Months": 2429,
-  "commitsThisMonth": 502,
-  "activeRepositories": 28,
+  "commitsYear": 3990,
+  "commits12Months": 4038,
+  "commitsThisMonth": 980,
+  "activeRepositories": 34,
   "months": [
     {
       "month": "2025-12",
-      "count": 39
+      "count": 48
     },
     {
       "month": "2026-01",
-      "count": 114
+      "count": 206
     },
     {
       "month": "2026-02",
-      "count": 121
+      "count": 193
     },
     {
       "month": "2026-03",
-      "count": 93
+      "count": 124
     },
     {
       "month": "2026-04",
-      "count": 197
+      "count": 273
     },
     {
       "month": "2026-05",
-      "count": 51
+      "count": 95
     },
     {
       "month": "2026-06",
-      "count": 31
+      "count": 53
     },
     {
       "month": "2026-07",
-      "count": 174
+      "count": 336
     },
     {
       "month": "2026-08",
-      "count": 133
+      "count": 228
     },
     {
       "month": "2026-09",
-      "count": 239
+      "count": 349
     },
     {
       "month": "2026-10",
-      "count": 735
+      "count": 1153
     },
     {
       "month": "2026-11",
-      "count": 502
+      "count": 980
     }
   ],
   "languages": [
     {
       "name": "Svelte",
-      "percent": 39.25970955836636
+      "percent": 36.488328713784455
     },
     {
       "name": "TypeScript",
-      "percent": 16.261886912473383
+      "percent": 18.79083473271791
     },
     {
       "name": "Python",
-      "percent": 11.105397726117939
+      "percent": 14.42550137939862
     },
     {
       "name": "JavaScript",
-      "percent": 9.283333025012404
+      "percent": 8.655252038384212
     },
     {
-      "name": "Nim",
-      "percent": 8.205299265280903
+      "name": "Kotlin",
+      "percent": 7.30403068315097
     },
     {
       "name": "Other",
-      "percent": 15.884373512749015
+      "percent": 14.336052452563838
     }
   ]
 }
