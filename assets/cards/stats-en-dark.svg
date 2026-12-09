@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-label="GITHUB ACTIVITY: Commits 2026 4,115, Commits · 12 months 4,115, Commits this month 32, Active repositories 38; Top languages: Svelte 34%, Python 18%, TypeScript 18%, JavaScript 9%, Kotlin 7%, Other 14%">
-<title>GITHUB ACTIVITY: Commits 2026 4,115, Commits · 12 months 4,115, Commits this month 32, Active repositories 38; Top languages: Svelte 34%, Python 18%, TypeScript 18%, JavaScript 9%, Kotlin 7%, Other 14%</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-label="GITHUB ACTIVITY: Commits 2026 4,129, Commits · 12 months 4,129, Commits this month 46, Active repositories 38; Top languages: Svelte 33%, Python 19%, TypeScript 17%, JavaScript 9%, Kotlin 7%, Other 14%">
+<title>GITHUB ACTIVITY: Commits 2026 4,129, Commits · 12 months 4,129, Commits this month 46, Active repositories 38; Top languages: Svelte 33%, Python 19%, TypeScript 17%, JavaScript 9%, Kotlin 7%, Other 14%</title>
 <defs>
 <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) scale(560 300)"><stop stop-color="rgba(129,140,248,0.16)"/><stop offset="1" stop-color="rgba(129,140,248,0.16)" stop-opacity="0"/></radialGradient>
 </defs>
@@ -9,13 +9,13 @@
 <circle cx="32" cy="38" r="4" fill="#818cf8"/><text x="44" y="42" font-size="12" font-weight="700" fill="#8b95a9" letter-spacing="1.3">LAST 12 MONTHS</text>
 <text x="812" y="42" font-size="12" font-weight="400" fill="#5d677b" text-anchor="end">Updated 9 Dec 2026</text>
 <rect x="24" y="60" width="189" height="84" rx="12" fill="#171f30"/>
-<text x="42" y="104" font-size="28" font-weight="700" fill="#818cf8" letter-spacing="-0.5">4,115</text>
+<text x="42" y="104" font-size="28" font-weight="700" fill="#818cf8" letter-spacing="-0.5">4,129</text>
 <text x="42" y="128" font-size="12.5" font-weight="400" fill="#8b95a9">Commits 2026</text>
 <rect x="225" y="60" width="189" height="84" rx="12" fill="#171f30"/>
-<text x="243" y="104" font-size="28" font-weight="700" fill="#e8ecf4" letter-spacing="-0.5">4,115</text>
+<text x="243" y="104" font-size="28" font-weight="700" fill="#e8ecf4" letter-spacing="-0.5">4,129</text>
 <text x="243" y="128" font-size="12.5" font-weight="400" fill="#8b95a9">Commits · 12 months</text>
 <rect x="426" y="60" width="189" height="84" rx="12" fill="#171f30"/>
-<text x="444" y="104" font-size="28" font-weight="700" fill="#e8ecf4" letter-spacing="-0.5">32</text>
+<text x="444" y="104" font-size="28" font-weight="700" fill="#e8ecf4" letter-spacing="-0.5">46</text>
 <text x="444" y="128" font-size="12.5" font-weight="400" fill="#8b95a9">Commits this month</text>
 <rect x="627" y="60" width="189" height="84" rx="12" fill="#171f30"/>
 <text x="645" y="104" font-size="28" font-weight="700" fill="#e8ecf4" letter-spacing="-0.5">38</text>
@@ -55,25 +55,25 @@
 <rect x="422.0" y="226.5" width="27.5" height="67.5" rx="4" fill="#818cf8" opacity="0.6"/>
 <text x="435.75" y="314" font-size="11" font-weight="500" fill="#5d677b" text-anchor="middle">Nov</text>
 <text x="435.75" y="220.47209949914205" font-size="10.5" font-weight="600" fill="#8b95a9" text-anchor="middle">1,073</text>
-<rect x="459.5" y="282.3" width="27.5" height="11.7" rx="4" fill="#818cf8" opacity="1"/>
+<rect x="459.5" y="280.0" width="27.5" height="14.0" rx="4" fill="#818cf8" opacity="1"/>
 <text x="473.25" y="314" font-size="11" font-weight="700" fill="#818cf8" text-anchor="middle">Dec</text>
-<text x="473.25" y="276.3383936964717" font-size="10.5" font-weight="600" fill="#818cf8" text-anchor="middle">32</text>
+<text x="473.25" y="274.0182252192692" font-size="10.5" font-weight="600" fill="#818cf8" text-anchor="middle">46</text>
 <rect x="526" y="168" width="290" height="168" rx="12" fill="#171f30"/>
 <text x="544" y="196" font-size="12.5" font-weight="600" fill="#8b95a9">Top languages</text>
 <clipPath id="langbar"><rect x="544" y="210" width="254" height="10" rx="5"/></clipPath>
-<g clip-path="url(#langbar)"><rect x="544" y="210" width="254" height="10" fill="#1f2839"/><rect x="544.0" y="210" width="85.2" height="10" fill="#818cf8"/><rect x="629.2" y="210" width="46.9" height="10" fill="#38bdf8"/><rect x="676.1" y="210" width="44.8" height="10" fill="#34d399"/><rect x="720.9" y="210" width="23.6" height="10" fill="#fbbf24"/><rect x="744.6" y="210" width="17.1" height="10" fill="#a78bfa"/><rect x="761.7" y="210" width="36.3" height="10" fill="#5d677b"/></g>
+<g clip-path="url(#langbar)"><rect x="544" y="210" width="254" height="10" fill="#1f2839"/><rect x="544.0" y="210" width="84.1" height="10" fill="#818cf8"/><rect x="628.1" y="210" width="48.5" height="10" fill="#38bdf8"/><rect x="676.6" y="210" width="44.3" height="10" fill="#34d399"/><rect x="720.9" y="210" width="23.5" height="10" fill="#fbbf24"/><rect x="744.4" y="210" width="16.9" height="10" fill="#a78bfa"/><rect x="761.3" y="210" width="36.7" height="10" fill="#5d677b"/></g>
 <circle cx="549" cy="246" r="5" fill="#818cf8"/>
 <text x="560" y="250" font-size="13" font-weight="600" fill="#e8ecf4">Svelte</text>
-<text x="659" y="250" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">34%</text>
+<text x="659" y="250" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">33%</text>
 <circle cx="676" cy="246" r="5" fill="#38bdf8"/>
 <text x="687" y="250" font-size="13" font-weight="600" fill="#e8ecf4">Python</text>
-<text x="786" y="250" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">18%</text>
+<text x="786" y="250" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">19%</text>
 <circle cx="549" cy="274" r="5" fill="#34d399"/>
 <text x="560" y="278" font-size="13" font-weight="600" fill="#e8ecf4">TypeScript</text>
-<text x="659" y="278" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">18%</text>
+<text x="659" y="278" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">17%</text>
 <circle cx="676" cy="274" r="5" fill="#fbbf24"/>
 <text x="687" y="278" font-size="13" font-weight="600" fill="#e8ecf4">JavaScript</text>
-<text x="786" y="278" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">9.3%</text>
+<text x="786" y="278" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">9.2%</text>
 <circle cx="549" cy="302" r="5" fill="#a78bfa"/>
 <text x="560" y="306" font-size="13" font-weight="600" fill="#e8ecf4">Kotlin</text>
 <text x="659" y="306" font-size="12.5" font-weight="400" fill="#8b95a9" text-anchor="end">6.7%</text>
