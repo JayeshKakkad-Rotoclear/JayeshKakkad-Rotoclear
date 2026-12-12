@@ -1,8 +1,27 @@
 **English** · [Deutsch](README.de.md)
 
+<a href="https://www.jayesh-kakkad.de/en/">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 930px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero/hero-en-dark-phone-still.webp">
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 930px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-en-dark-phone.webp">
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 930px) and (prefers-reduced-motion: reduce)" srcset="assets/hero/hero-en-light-phone-still.webp">
+    <source media="(max-width: 640px), (min-width: 768px) and (max-width: 930px)" srcset="assets/hero/hero-en-light-phone.webp">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero/hero-en-dark-desktop-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-en-dark-desktop.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-en-light-desktop-still.webp">
+    <img alt="Jayesh Kakkad · Software architect &amp; systems thinker. Complex systems. Human impact. I connect the shop floor, the field and the office through software that people actually use. A slowly moving drawing of the connected system: an isometric block of ground with boreholes, a drilling rig in the rain, a machine tool with a camera, a lab, a server and a desk, joined by data lines. The rig drills a borehole and the core travels to the core box. Links to jayesh-kakkad.de, where you can drill a borehole yourself." src="assets/hero/hero-en-light-desktop.webp" width="100%">
+  </picture>
+</a>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-en-dark.svg">
-  <img alt="Jayesh Kakkad — Software Architect and Embedded Systems Engineer. Building secure, scalable platforms where embedded hardware meets modern software: from device firmware and edge video pipelines to platform services and web apps." src="assets/cards/hero-en-light.svg" width="100%">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 930px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/cards/system-en-dark-phone-still.svg">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 930px) and (prefers-color-scheme: dark)" srcset="assets/cards/system-en-dark-phone.svg">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 930px) and (prefers-reduced-motion: reduce)" srcset="assets/cards/system-en-light-phone-still.svg">
+  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 930px)" srcset="assets/cards/system-en-light-phone.svg">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/cards/system-en-dark-desktop-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/system-en-dark-desktop.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/system-en-light-desktop-still.svg">
+  <img alt="From device to software: 01 Device (firmware, drivers), 02 Edge (video pipelines), 03 Platform (services, data), 04 Interface (web apps). A data pulse travels from stage to stage." src="assets/cards/system-en-light-desktop.svg" width="100%">
 </picture>
 
 [Portfolio ↗](https://www.jayesh-kakkad.de) · [LinkedIn ↗](https://www.linkedin.com/in/jayesh-kakkad) · [Email ↗](mailto:contact@jayesh-kakkad.com)
