@@ -68,14 +68,14 @@ Four projects from the catalogue, with project context on my website and source 
 <a href="https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoclear-desktop-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/camera-en-dark.webp"><img src="assets/work/camera-en-light.webp" width="48%" alt="Rotoclear Camera Manager (Web &amp; mobile): the project’s exploded figure from the portfolio. Opens the project page on jayesh-kakkad.de."></picture></a>
 </p>
 <p>
-<a href="https://www.jayesh-kakkad.de/en/projects/jayeshkakkad-rotoclear--vintage-dsp-revival-lab/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/dsp-en-dark.webp"><img src="assets/work/dsp-en-light.webp" width="48%" alt="Vintage DSP Revival Lab (Embedded &amp; systems): the project’s exploded figure from the portfolio. Opens the project page on jayesh-kakkad.de."></picture></a>
-<a href="https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoannotate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/annotate-en-dark.webp"><img src="assets/work/annotate-en-light.webp" width="48%" alt="RotoAnnotate (AI &amp; vision): the project’s exploded figure from the portfolio. Opens the project page on jayesh-kakkad.de."></picture></a>
+<a href="https://www.jayesh-kakkad.de/en/projects/jayeshkakkad-rotoclear--erechnung-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/invoice-en-dark.webp"><img src="assets/work/invoice-en-light.webp" width="48%" alt="Rechnung Bridge (Business software): the project’s exploded figure from the portfolio. Opens the project page on jayesh-kakkad.de."></picture></a>
+<a href="https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoclear-hub/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work/hub-en-dark.webp"><img src="assets/work/hub-en-light.webp" width="48%" alt="Rotoclear Hub (Business software): the project’s exploded figure from the portfolio. Opens the project page on jayesh-kakkad.de."></picture></a>
 </p>
 
 - [**Production Planning**](https://www.jayesh-kakkad.de/en/work/production-planning/) · Business software — Production, inspection, labels and traceability connected across the web, Android and ABAS ERP.
 - [**Rotoclear Camera Manager**](https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoclear-desktop-app/) · Web & mobile — A multi-camera desktop application with live views, controls, local recordings and shared-workstation access.
-- [**Vintage DSP Revival Lab**](https://www.jayesh-kakkad.de/en/projects/jayeshkakkad-rotoclear--vintage-dsp-revival-lab/) · Embedded & systems — A host-based exploration of the Blackfin ADSP-BF533, fixed-point DSP and reproducible development. Hardware integration is future work.
-- [**RotoAnnotate**](https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoannotate/) · AI & vision — An annotation workflow combining vision-language model proposals, human review and learning from corrections.
+- [**Rechnung Bridge**](https://www.jayesh-kakkad.de/en/projects/jayeshkakkad-rotoclear--erechnung-platform/) · Business software — An invoice workspace for creating or importing documents, reviewing data and validating structured e-invoice formats.
+- [**Rotoclear Hub**](https://www.jayesh-kakkad.de/en/projects/rotoclear-gmbh--rotoclear-hub/) · Business software — A customer portal for product registration, datasets, AI training requests and model delivery. Training is performed externally.
 
 [View the full catalogue ↗](https://www.jayesh-kakkad.de/en/projects/) · [Browse repositories ↗](https://github.com/JayeshKakkad-Rotoclear?tab=repositories)
 <!-- /card:work -->

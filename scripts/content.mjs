@@ -116,13 +116,13 @@ export const WORK = [
     de: ['Rotoclear Camera Manager', 'Web & Mobil', 'Eine Desktop-Anwendung für mehrere Kameras mit Liveansichten, Steuerung, lokalen Aufzeichnungen und Zugriff an gemeinsam genutzten Arbeitsplätzen.'],
   },
   {
-    key: 'dsp', figure: 'dsp', path: 'projects/jayeshkakkad-rotoclear--vintage-dsp-revival-lab/',
-    en: ['Vintage DSP Revival Lab', 'Embedded & systems', 'A host-based exploration of the Blackfin ADSP-BF533, fixed-point DSP and reproducible development. Hardware integration is future work.'],
-    de: ['Vintage DSP Revival Lab', 'Embedded & Systeme', 'Eine hostbasierte Erkundung des Blackfin ADSP-BF533, der Festkomma-Signalverarbeitung und reproduzierbarer Entwicklung. Die Hardwareanbindung ist ein späterer Schritt.'],
+    key: 'invoice', figure: 'invoice', path: 'projects/jayeshkakkad-rotoclear--erechnung-platform/',
+    en: ['Rechnung Bridge', 'Business software', 'An invoice workspace for creating or importing documents, reviewing data and validating structured e-invoice formats.'],
+    de: ['Rechnung Bridge', 'Unternehmenssoftware', 'Ein Arbeitsbereich für Rechnungen: Dokumente erstellen oder importieren, Daten prüfen und strukturierte E-Rechnungsformate validieren.'],
   },
   {
-    key: 'annotate', figure: 'vision', path: 'projects/rotoclear-gmbh--rotoannotate/',
-    en: ['RotoAnnotate', 'AI & vision', 'An annotation workflow combining vision-language model proposals, human review and learning from corrections.'],
-    de: ['RotoAnnotate', 'KI & Bildverarbeitung', 'Ein Annotationsablauf, der Vorschläge eines Vision-Language-Modells, menschliche Prüfung und Lernen aus Korrekturen verbindet.'],
+    key: 'hub', figure: 'x-rotoclear-hub', path: 'projects/rotoclear-gmbh--rotoclear-hub/',
+    en: ['Rotoclear Hub', 'Business software', 'A customer portal for product registration, datasets, AI training requests and model delivery. Training is performed externally.'],
+    de: ['Rotoclear Hub', 'Unternehmenssoftware', 'Ein Kundenportal für Produktregistrierung, Datensätze, KI-Trainingsanfragen und Modellbereitstellung. Das Training erfolgt extern.'],
   },
 ];
