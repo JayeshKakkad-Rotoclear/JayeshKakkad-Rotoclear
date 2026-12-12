@@ -30,19 +30,19 @@ THEMES = {  # from portfolio src/styles/tokens.css
 LAYOUTS = {
     'desktop': dict(w=846, h=440, scale=1.5, scene=(0, 0, 846, 440),
                     framing=dict(target=[0.3, -1.5, 0.3], zoom=0.74, sx=0.25, sy=0.0, ax=0.5)),
-    'phone': dict(w=340, h=600, scale=2.4, scene=(0, 300, 340, 300),
+    'phone': dict(w=340, h=600, scale=620 / 340, scene=(0, 300, 340, 300),
                   framing=dict(target=[0.3, -1.2, 0.3], zoom=0.9, sx=0.0, sy=0.0, ax=0.5)),
 }
 
 CSS = {
     'desktop': '''
       #t{width:846px;height:440px;position:relative}
-      .copy{position:absolute;left:30px;top:84px;width:410px}
-      .eyebrow{font:500 13.5px/1.4 Manrope;margin:0 0 14px;display:flex;gap:8px;align-items:center}
+      .copy{position:absolute;left:30px;top:70px;width:420px}
+      .eyebrow{font:500 14.5px/1.4 Manrope;margin:0 0 14px;display:flex;gap:8px;align-items:center}
       h1{font:400 58px/1.0 'Instrument Serif';letter-spacing:-.012em;margin:0}
-      .lede{font:400 15.5px/1.55 Manrope;margin:18px 0 22px;max-width:350px}
-      .cta{font:600 13px/1 Manrope;padding:11px 18px;border-radius:99px;display:inline-block}
-      .path{position:absolute;left:30px;bottom:22px;font:500 9.5px/1 'JetBrains Mono';letter-spacing:.14em}''',
+      .lede{font:400 17.5px/1.5 Manrope;margin:16px 0 20px;max-width:390px}
+      .cta{font:600 14px/1 Manrope;padding:11px 18px;border-radius:99px;display:inline-block}
+      .path{position:absolute;left:30px;bottom:22px;font:500 10px/1 'JetBrains Mono';letter-spacing:.14em}''',
     'phone': '''
       #t{width:340px;height:600px;position:relative}
       .copy{position:absolute;left:20px;top:26px;width:300px}
