@@ -1,13 +1,14 @@
 name: Profile Cards
 on:
   schedule:
-    - cron: "30 */12 * * *"   # Twice daily, 30 min after GitHub Metrics
+    # Four times a day. GitHub delays or drops scheduled runs under load, so one run a day is not enough.
+    - cron: "17 1,7,13,19 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
     paths:
-      - scripts/profile-cards.mjs
+      - scripts/**
       - .github/workflows/profile-cards.yml
 
 permissions:
@@ -20,6 +21,7 @@ concurrency:
 jobs:
   cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -27,28 +29,25 @@ jobs:
         with:
           node-version: 22
 
+      # No browser and no GPU here: the cards are plain SVG text. The hero loop and the work tiles are
+      # rendered locally and committed (see PROFILE_MAINTENANCE.md).
+      # A missing token or a failed fetch ends the run with an error: the run turns red and the cards keep
+      # their last "as of" date, so stale numbers never pass for fresh ones.
       - name: Render cards with fresh stats
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
-        run: |
-          if [[ -z "$METRICS_TOKEN" ]]; then
-            echo "::warning::METRICS_TOKEN is missing; rendering cards from the last stats snapshot. See METRICS_SETUP.md."
-            node scripts/profile-cards.mjs
-          else
-            node scripts/profile-cards.mjs --fetch
-          fi
+        run: node scripts/profile-cards.mjs --fetch
 
       - name: Commit changed cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/cards
+          git add assets/cards README.md README.de.md
           if git diff --cached --quiet; then
             echo "Cards unchanged."
             exit 0
           fi
-          git commit -m "chore: update profile cards"
-          # The metrics workflow also commits to main; rebase onto it if needed
+          git commit -m "Update profile cards"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0
