@@ -381,7 +381,7 @@ function renderBuild(c, t, layout, still) {
 const buildAlt = (c) => `${c.build.title}. ${c.build.items.map(([n, d, tags], i) => `${String(i + 1).padStart(2, '0')} ${n}: ${d} (${tags.join(', ')})`).join(' ')}`;
 
 // ---------------------------------------------------------------------------
-// Card: GitHub activity (the monthly trace draws in once, then stays)
+// Card: GitHub activity (all data always drawn; only a slow ring pulses at the running month)
 // ---------------------------------------------------------------------------
 
 const fmt = (n, locale) => Number(n || 0).toLocaleString(locale);
@@ -409,16 +409,18 @@ function trace(a, t, stats, [x, y, w, h], still, phone) {
   const full = xy.slice(0, -1), last = xy.slice(-2);
   const d = (list) => 'M' + list.map(([px, py]) => `${r1(px)} ${r1(py)}`).join(' L');
   // complete months: solid; the current month is still running: dashed
-  parts.push(`<path d="${d(full)}" fill="none" stroke="${t.trace}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" pathLength="100"${still ? '' : ' class="a draw"'}/>`);
-  parts.push(`<g${still ? '' : ' class="a late"'}>`);
+  parts.push(`<path d="${d(full)}" fill="none" stroke="${t.trace}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`);
+  // No draw-in: a browser that starts the animation late (an image below the fold, Firefox) would show an empty chart.
   parts.push(`<path d="${d(last)}" fill="none" stroke="${t.trace}" stroke-width="2" stroke-dasharray="3 4"/>`);
   // Direct labels: the peak above its point; the running month (hollow point) in the panel header, clear of the line.
   const peak = months.findIndex(m => m.count === max), now = months.length - 1;
   const [qx, qy] = xy[peak], anchor = qx > px1 - 40 ? 'end' : qx < px0 + 40 ? 'start' : 'middle';
   if (peak !== now) parts.push(text(qx + (anchor === 'end' ? 6 : anchor === 'start' ? -6 : 0), qy - 11, fmt(max, a.locale), { size: 13, fill: t.onPanel, anchor }));
+  if (!still) parts.push(`<g class="m"><circle cx="${r1(xy[now][0])}" cy="${r1(xy[now][1])}" r="4" fill="none" stroke="${t.trace}" stroke-width="1.5" opacity="0">` +
+    `<animate attributeName="r" dur="3.2s" repeatCount="indefinite" values="4;15" keyTimes="0;1"/>` +
+    `<animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" values="0;.8;0" keyTimes="0;.12;1"/></circle></g>`);
   for (const i of new Set([peak, now])) parts.push(`<circle cx="${r1(xy[i][0])}" cy="${r1(xy[i][1])}" r="4" fill="${i === now ? t.panel : t.trace}" stroke="${t.trace}" stroke-width="2"/>`);
   parts.push(text(phone ? x + 16 : x + w - 16, y + (phone ? 46 : 26), `${monthName(months[now].month, a.locale)} ${fmt(months[now].count, a.locale)} · ${a.partial}`, { size: 13, fill: t.onPanel, anchor: phone ? 'start' : 'end' }));
-  parts.push('</g>');
   months.forEach((m, i) => {
     if (phone && (now - i) % 2) return;
     parts.push(text(xy[i][0], py1 + 24, monthName(m.month, a.locale), { size: 12.5, fill: t.onPanelMuted, family: MONO, anchor: 'middle' }));
@@ -468,10 +470,7 @@ function renderActivity(c, t, layout, stats, still) {
     parts.push(text(22, 548, a.languages, { size: 15, fill: t.muted }));
     parts.push(languageRows(a, t, stats, (i) => ({ x: 22, y: 582 + i * 34, w: 296 })));
   }
-  const css = still ? '' :
-    '@keyframes draw{from{stroke-dasharray:100;stroke-dashoffset:100}to{stroke-dasharray:100;stroke-dashoffset:0}}.draw{animation:draw 2.4s cubic-bezier(.65,0,.35,1) .3s backwards}' +
-    '@keyframes late{from{opacity:0}to{opacity:1}}.late{animation:late .6s ease-out 2.5s backwards}';
-  return frame(w, h, t, parts.join('\n'), activityAlt(c, stats), css);
+  return frame(w, h, t, parts.join('\n'), activityAlt(c, stats), still ? '' : ' ');
 }
 
 function activityAlt(c, stats) {
