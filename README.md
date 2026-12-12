@@ -38,18 +38,11 @@ Alongside engineering, I volunteer as an instructor at [ReDI School of Digital I
   <img alt="GitHub activity: commits this year, in the last 12 months and this month, active repositories, commits per month across personal and organisation repositories, and top languages. Refreshed twice a day." src="assets/cards/stats-en-light.svg" width="100%">
 </picture>
 
-<details>
-<summary>Detailed GitHub metrics</summary>
-
-![Detailed GitHub activity and statistics](github-metrics.svg)
-
-</details>
-
 ## Explore My Work
 
 Browse the complete collection, with project context on my website and source code in GitHub.
 
-[View project catalogue ↗](https://www.jayesh-kakkad.de/projects/) · [Browse repositories ↗](https://github.com/JayeshKakkad-Rotoclear?tab=repositories)
+[View project catalogue ↗](https://www.jayesh-kakkad.de/en/projects/) · [Browse repositories ↗](https://github.com/JayeshKakkad-Rotoclear?tab=repositories)
 
 ## Mentoring & Teaching
 

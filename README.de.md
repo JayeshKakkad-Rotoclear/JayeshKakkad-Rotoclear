@@ -38,13 +38,6 @@ Neben meiner Entwicklungsarbeit unterrichte ich ehrenamtlich an der [ReDI School
   <img alt="GitHub-Aktivität: Commits in diesem Jahr, in den letzten 12 Monaten und diesen Monat, aktive Repositories, Commits pro Monat über persönliche und Organisations-Repositories sowie häufigste Sprachen. Wird zweimal täglich aktualisiert." src="assets/cards/stats-de-light.svg" width="100%">
 </picture>
 
-<details>
-<summary>Ausführliche GitHub-Statistiken</summary>
-
-![Ausführliche GitHub-Aktivität und Statistiken](github-metrics.svg)
-
-</details>
-
 ## Meine Arbeit entdecken
 
 Die vollständige Sammlung: Projektkontext auf meiner Website, Quellcode auf GitHub.
