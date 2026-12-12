@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T05:57:56.371Z",
+  "generatedAt": "2026-12-12T23:09:28.310Z",
   "year": 2026,
   "window": {
     "from": "2025-12-13",
     "to": "2026-12-12"
   },
-  "commitsYear": 4290,
-  "commits12Months": 4317,
-  "commitsThisMonth": 207,
+  "commitsYear": 4332,
+  "commits12Months": 4359,
+  "commitsThisMonth": 249,
   "activeRepositories": 42,
   "months": [
     {
@@ -56,33 +56,33 @@
     },
     {
       "month": "2026-12",
-      "count": 207
+      "count": 249
     }
   ],
   "languages": [
     {
       "name": "Svelte",
-      "percent": 31.010838825889707
+      "percent": 29.958907085904425
     },
     {
       "name": "Python",
-      "percent": 22.509771266232313
+      "percent": 21.76652599310053
     },
     {
       "name": "TypeScript",
-      "percent": 16.230628874339136
+      "percent": 15.639981915298693
     },
     {
       "name": "JavaScript",
-      "percent": 9.600656841471329
+      "percent": 12.43980395636567
     },
     {
       "name": "Kotlin",
-      "percent": 6.204382773682159
+      "percent": 5.97812858872448
     },
     {
       "name": "Other",
-      "percent": 14.443721418385355
+      "percent": 14.216652460606207
     }
   ]
 }
