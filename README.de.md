@@ -99,7 +99,7 @@ Vier Projekte aus dem Katalog: Projektkontext auf meiner Website, Quellcode auf 
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/cards/activity-de-dark-desktop-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-de-dark-desktop.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/activity-de-light-desktop-still.svg">
-  <img alt="GitHub-Aktivität, Stand 14. Dez. 2026: Commits 2026 4.348, Commits · letzte 12 Monate 4.375, Commits diesen Monat 265, Aktive Repositories 43. Commits pro Monat · alle Repositories: Jan 206, Feb 193, Mär 124, Apr 273, Mai 95, Jun 53, Jul 336, Aug 228, Sep 349, Okt 1.153, Nov 1.073, Dez 265 (bisher). Häufigste Sprachen: Svelte 30 %, Python 22 %, TypeScript 16 %, JavaScript 12 %, Kotlin 5,9 %, Andere 14 %." src="assets/cards/activity-de-light-desktop.svg" width="100%">
+  <img alt="GitHub-Aktivität, Stand 15. Dez. 2026: Commits 2026 4.354, Commits · letzte 12 Monate 4.376, Commits diesen Monat 271, Aktive Repositories 43. Commits pro Monat · alle Repositories: Jan 206, Feb 193, Mär 124, Apr 273, Mai 95, Jun 53, Jul 336, Aug 228, Sep 349, Okt 1.153, Nov 1.073, Dez 271 (bisher). Häufigste Sprachen: Svelte 29 %, Python 23 %, TypeScript 16 %, JavaScript 12 %, Kotlin 5,8 %, Andere 14 %." src="assets/cards/activity-de-light-desktop.svg" width="100%">
 </picture>
 
 <sub>Gezählt über persönliche und Organisations-Repositories mit der GitHub-Commit-Suche; wird mehrmals täglich aktualisiert.</sub>
