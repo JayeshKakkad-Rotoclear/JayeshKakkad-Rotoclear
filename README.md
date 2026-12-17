@@ -99,7 +99,7 @@ Four projects from the catalogue, with project context on my website and source 
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/cards/activity-en-dark-desktop-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-en-dark-desktop.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/activity-en-light-desktop-still.svg">
-  <img alt="GitHub activity, as of 17 Dec 2026: Commits in 2026 4,407, Commits · last 12 months 4,429, Commits this month 324, Active repositories 44. Commits per month · all repositories: Jan 206, Feb 193, Mar 124, Apr 273, May 95, Jun 53, Jul 336, Aug 228, Sep 349, Oct 1,153, Nov 1,073, Dec 324 (so far). Top languages: Svelte 27%, TypeScript 22%, Python 21%, JavaScript 12%, Kotlin 5.3%, Other 14%." src="assets/cards/activity-en-light-desktop.svg" width="100%">
+  <img alt="GitHub activity, as of 17 Dec 2026: Commits in 2026 4,463, Commits · last 12 months 4,485, Commits this month 380, Active repositories 44. Commits per month · all repositories: Jan 206, Feb 193, Mar 124, Apr 273, May 95, Jun 53, Jul 336, Aug 228, Sep 349, Oct 1,153, Nov 1,073, Dec 380 (so far). Top languages: Svelte 26%, TypeScript 22%, Python 21%, JavaScript 12%, Kotlin 5.2%, Other 14%." src="assets/cards/activity-en-light-desktop.svg" width="100%">
 </picture>
 
 <sub>Counted across personal and organisation repositories with GitHub commit search; refreshed several times a day.</sub>
