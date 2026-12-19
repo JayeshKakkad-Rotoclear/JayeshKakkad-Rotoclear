@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T22:50:39.720Z",
+  "generatedAt": "2026-12-19T06:18:55.983Z",
   "year": 2026,
   "window": {
-    "from": "2025-12-19",
-    "to": "2026-12-18"
+    "from": "2025-12-20",
+    "to": "2026-12-19"
   },
   "commitsYear": 4470,
-  "commits12Months": 4476,
+  "commits12Months": 4470,
   "commitsThisMonth": 387,
   "activeRepositories": 44,
   "months": [
