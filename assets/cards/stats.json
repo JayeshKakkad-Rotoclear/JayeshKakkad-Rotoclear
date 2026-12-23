@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:18:16.756Z",
+  "generatedAt": "2026-12-23T19:37:12.074Z",
   "year": 2026,
   "window": {
     "from": "2025-12-24",
@@ -62,27 +62,27 @@
   "languages": [
     {
       "name": "Svelte",
-      "percent": 26.100514150392268
+      "percent": 25.962121931301446
     },
     {
       "name": "TypeScript",
-      "percent": 22.002318294625965
+      "percent": 22.393749957130524
     },
     {
       "name": "Python",
-      "percent": 20.38899055481715
+      "percent": 20.280882429757067
     },
     {
       "name": "JavaScript",
-      "percent": 12.34449351370607
+      "percent": 12.288946721023878
     },
     {
       "name": "Kotlin",
-      "percent": 5.135112158728411
+      "percent": 5.1078843591980325
     },
     {
       "name": "Other",
-      "percent": 14.028571327730138
+      "percent": 13.966414601589051
     }
   ]
 }
