@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-31T20:34:07.707Z",
-  "year": 2026,
+  "generatedAt": "2027-01-01T08:27:02.222Z",
+  "year": 2027,
   "window": {
-    "from": "2026-01-01",
-    "to": "2026-12-31"
+    "from": "2026-01-02",
+    "to": "2027-01-01"
   },
-  "commitsYear": 4482,
+  "commitsYear": 0,
   "commits12Months": 4482,
-  "commitsThisMonth": 399,
+  "commitsThisMonth": 0,
   "activeRepositories": 44,
   "months": [
-    {
-      "month": "2026-01",
-      "count": 206
-    },
     {
       "month": "2026-02",
       "count": 193
@@ -57,6 +53,10 @@
     {
       "month": "2026-12",
       "count": 399
+    },
+    {
+      "month": "2027-01",
+      "count": 0
     }
   ],
   "languages": [
